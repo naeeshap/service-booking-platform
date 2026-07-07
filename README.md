@@ -1,10 +1,9 @@
 # Service Booking & Consulting Platform
 
-**EECS 3311 — Team 1 Project (Phase 2)**
-
-**Repository:** https://github.com/Mehdi-Jafarian/EECS3311-TEAM1-Project-Phase1
+**Repository:** https://github.com/naeeshap/serviceBookingPlatform.git
 
 ---
+**Phase 1**
 
 ## Overview
 
