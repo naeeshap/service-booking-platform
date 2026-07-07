@@ -1,6 +1,6 @@
 # Service Booking & Consulting Platform
 
-**Repository:** https://github.com/naeeshap/serviceBookingPlatform.git
+**Repository:** https://github.com/naeeshap/service-booking-platform
 
 ---
 **Phase 1**
